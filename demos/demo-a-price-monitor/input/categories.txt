@@ -1,0 +1,4 @@
+# Category pages to monitor, one URL per line. books.toscrape.com is a public practice store.
+https://books.toscrape.com/catalogue/category/books/travel_2/index.html
+https://books.toscrape.com/catalogue/category/books/mystery_3/index.html
+https://books.toscrape.com/catalogue/category/books/science-fiction_16/index.html

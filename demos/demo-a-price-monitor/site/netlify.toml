@@ -1,0 +1,6 @@
+# Netlify: import the repo and set Base directory to demos/demo-a-price-monitor/site.
+# This folder is a finished static page: nothing to install or build. To update it, run
+# `python scrape.py` (it rewrites index.html and data/), commit, and push.
+[build]
+  publish = "."
+  command = "echo 'static page: built locally by scrape.py'"

@@ -1,0 +1,41 @@
+{
+  "rows": 59,
+  "rejects": 0,
+  "duplicates_skipped": 0,
+  "columns": [
+    "sku",
+    "title",
+    "price",
+    "currency",
+    "in_stock",
+    "url"
+  ],
+  "stopped_early": null,
+  "null_rate": {
+    "sku": 0.0,
+    "title": 0.0,
+    "price": 0.0,
+    "currency": 0.0,
+    "in_stock": 0.0,
+    "url": 0.0
+  },
+  "demo": "A: e-commerce price monitor",
+  "target": "https://books.toscrape.com (public practice store)",
+  "run_at": "2026-11-28T09:43:38+00:00",
+  "duration_s": 7.7,
+  "categories": [
+    "https://books.toscrape.com/catalogue/category/books/travel_2/index.html",
+    "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+    "https://books.toscrape.com/catalogue/category/books/science-fiction_16/index.html"
+  ],
+  "listing_pages_fetched": 4,
+  "product_pages_fetched": 0,
+  "previous_snapshot": "2026-11-28T091655Z.csv",
+  "saved_snapshot": "2026-11-28T094338Z.csv",
+  "diff": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "note": null
+  }
+}

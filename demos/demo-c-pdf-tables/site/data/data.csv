@@ -1,0 +1,52 @@
+﻿source_file,page,invoice_no,invoice_date,vendor,line_no,section,sku,description,qty,unit,unit_price,amount,currency
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,1,,HX-M8-30,"Hex bolt M8 x 30 mm, zinc plated, box of 100",4,,12.40,49.60,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,2,,HX-M8-50,"Hex bolt M8 x 50 mm, zinc plated, box of 100",2,,15.85,31.70,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,3,,HX-M10-40,"Hex bolt M10 x 40 mm, zinc plated, box of 50",3,,14.20,42.60,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,4,,NT-M8,"Hex nut M8, zinc plated, box of 200",4,,6.95,27.80,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,5,,NT-M10,"Hex nut M10, zinc plated, box of 200",3,,8.10,24.30,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,6,,WS-M8,"Flat washer M8, zinc plated, box of 500",2,,7.30,14.60,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,7,,WS-M10,"Flat washer M10, zinc plated, box of 500",2,,8.45,16.90,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,8,,SC-M6-25,"Socket cap screw M6 x 25 mm, stainless steel A2-70, DIN 912, box of 100, replaces the zinc-plated SC-M6-25-Z that is no longer stocked",5,,18.90,94.50,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,9,,SC-M5-16,"Socket cap screw M5 x 16 mm, stainless steel A2-70, box of 100",3,,13.75,41.25,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,10,,WD-4X40,"Wood screw 4.0 x 40 mm, countersunk, yellow passivated, box of 200",6,,5.60,33.60,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,11,,WD-5X60,"Wood screw 5.0 x 60 mm, countersunk, yellow passivated, box of 200",4,,8.25,33.00,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,12,,AN-M8,"Concrete anchor M8 x 75 mm with nut and washer, box of 50",2,,21.40,42.80,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,13,,AN-M10,"Concrete anchor M10 x 95 mm with nut and washer, box of 25",2,,19.95,39.90,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,14,,RV-4X10,"Blind rivet 4.0 x 10 mm, aluminium, box of 500",3,,9.80,29.40,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,15,,TH-M8-1M,"Threaded rod M8 x 1 m, zinc plated",10,,1.65,16.50,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,16,,TH-M10-1M,"Threaded rod M10 x 1 m, zinc plated",8,,2.30,18.40,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,17,,CT-50,"Cable tie 200 x 4.8 mm, black, UV resistant, bag of 100",12,,3.15,37.80,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,18,,CT-75,"Cable tie 300 x 4.8 mm, black, UV resistant, bag of 100",8,,4.40,35.20,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,19,,PL-8,"Wall plug 8 mm, nylon, box of 100",6,,3.90,23.40,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,20,,PL-10,"Wall plug 10 mm, nylon, box of 100",4,,4.85,19.40,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,21,,HG-150,"Heavy-duty gate hinge 150 mm, galvanised steel, pair, supplied with fixing screws and an installation sheet",3,,16.70,50.10,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,22,,BR-90,"Angle bracket 90 x 90 x 65 mm, galvanised, pack of 10",5,,11.20,56.00,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,23,,LB-38,"Lag bolt 3/8 x 4 inch, galvanised, box of 25",2,,17.60,35.20,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,24,,SP-6,"Spring washer M6, stainless steel, box of 200",2,,6.40,12.80,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,25,,EY-M8,"Eye bolt M8, zinc plated, pack of 10",3,,9.15,27.45,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,26,,CL-25,"Hose clip 16-25 mm, stainless steel, pack of 20",4,,7.85,31.40,GBP
+invoice_uk_ruled.pdf,1,INV-2026-0417,2026-11-14,Example Fasteners Ltd,27,,SH-50,"Shelf bracket 200 x 250 mm, white, pair",6,,4.95,29.70,GBP
+invoice_uk_ruled.pdf,2,INV-2026-0417,2026-11-14,Example Fasteners Ltd,28,,GL-310,"Construction adhesive, 310 ml cartridge",12,,5.25,63.00,GBP
+invoice_uk_ruled.pdf,2,INV-2026-0417,2026-11-14,Example Fasteners Ltd,29,,SL-310,"Silicone sealant, clear, 310 ml cartridge",12,,4.10,49.20,GBP
+invoice_uk_ruled.pdf,2,INV-2026-0417,2026-11-14,Example Fasteners Ltd,30,,TP-50,"Duct tape 50 mm x 50 m, silver",6,,6.75,40.50,GBP
+invoice_uk_ruled.pdf,2,INV-2026-0417,2026-11-14,Example Fasteners Ltd,31,,DISC,Trade discount 5%,1,,-53.40,-53.40,GBP
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,1,HARDWARE,LT-14,"Laptop stand, aluminum, adjustable",4,ea,39.00,156.00,USD
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,2,HARDWARE,MN-27,"27-inch monitor, IPS, USB-C",2,ea,289.99,579.98,USD
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,3,HARDWARE,KB-W1,Wireless keyboard and mouse set,4,ea,54.50,218.00,USD
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,4,HARDWARE,DK-U3,"USB-C docking station, 3 displays",2,ea,179.00,358.00,USD
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,5,HARDWARE,CB-HD,HDMI cable 6 ft,6,ea,8.75,52.50,USD
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,7,SUPPLIES,PP-A4,"Copy paper, letter, 10 reams",5,case,42.80,214.00,USD
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,8,SUPPLIES,NB-A5,"Notebook, dotted, A5, pack of 6",4,pk,17.40,69.60,USD
+invoice_us_sections.pdf,1,10293,2026-11-20,Example Office Supply Co.,10,SERVICES,SU-2Y,"Extended support plan, 2 years",2,ea,120.00,240.00,USD
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,1,,10-4471,"Werkbank Buche, 1500 x 700 mm",1,Stk,1249.00,1249.00,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,2,,10-4480,"Schraubstock 125 mm, Grauguss",2,Stk,189.50,379.00,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,3,,22-0912,"Schweißdraht SG2, 1,0 mm",2.5,kg,8.40,21.00,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,4,,22-0915,"Schutzgas Argon/CO2, Flaschenfüllung 20 l",2,Stk,64.90,129.80,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,5,,31-1102,"Flachstahl S235, 40 x 8 mm",12,m,6.35,76.20,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,6,,31-1140,"Rundrohr verzinkt, 33,7 x 2,6 mm",18.5,m,4.80,88.80,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,7,,40-0021,"Trennscheibe 125 x 1,0 mm, Edelstahl",50,Stk,1.35,67.50,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,8,,40-0034,"Fächerschleifscheibe K60, 125 mm",20,Stk,2.95,59.00,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,9,,55-3001,"Arbeitshandschuhe Leder, Gr. 10",12,Paar,4.60,55.20,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,10,,55-3010,"Schutzbrille, klar, EN 166",10,Stk,3.85,38.50,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,11,,70-0001,Montage vor Ort,6.5,Std,68.00,442.00,EUR
+rechnung_de_plain.pdf,1,RE-88213,2026-11-03,Beispiel Industriebedarf GmbH,12,,70-0002,Anfahrtspauschale,1,Stk,45.00,45.00,EUR

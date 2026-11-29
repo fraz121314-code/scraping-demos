@@ -1,0 +1,36 @@
+{
+  "rows": 257,
+  "rejects": 0,
+  "duplicates_skipped": 0,
+  "columns": [
+    "name",
+    "address",
+    "phone",
+    "rating",
+    "url"
+  ],
+  "stopped_early": null,
+  "null_rate": {
+    "name": 0.0,
+    "address": 0.0,
+    "phone": 0.039,
+    "rating": 0.16,
+    "url": 0.0
+  },
+  "demo": "B: paginated directory scraper",
+  "target": "cqc.org.uk provider 'services' pages listed in input/start_urls.txt",
+  "run_at": "2026-11-28T09:44:19+00:00",
+  "duration_s": 40.8,
+  "start_urls": [
+    "https://www.cqc.org.uk/provider/1-102642955/services",
+    "https://www.cqc.org.uk/provider/1-101670641/services"
+  ],
+  "pages_fetched": 29,
+  "archived_skipped": 26,
+  "rating_counts": {
+    "Requires improvement": 21,
+    "Good": 181,
+    "Outstanding": 13,
+    "Inadequate": 1
+  }
+}

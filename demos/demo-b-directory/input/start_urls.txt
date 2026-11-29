@@ -1,0 +1,4 @@
+# First page of each listing to crawl, one URL per line. Each is a care provider's public "services"
+# page on the Care Quality Commission site; the scraper follows its next-page links to the end.
+https://www.cqc.org.uk/provider/1-102642955/services
+https://www.cqc.org.uk/provider/1-101670641/services

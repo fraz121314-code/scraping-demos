@@ -1,0 +1,87 @@
+{
+  "rows": 51,
+  "rejects": 2,
+  "duplicates_skipped": 0,
+  "columns": [
+    "source_file",
+    "page",
+    "invoice_no",
+    "invoice_date",
+    "vendor",
+    "line_no",
+    "section",
+    "sku",
+    "description",
+    "qty",
+    "unit",
+    "unit_price",
+    "amount",
+    "currency"
+  ],
+  "stopped_early": null,
+  "null_rate": {
+    "source_file": 0.0,
+    "page": 0.0,
+    "invoice_no": 0.0,
+    "invoice_date": 0.0,
+    "vendor": 0.0,
+    "line_no": 0.0,
+    "section": 0.843,
+    "sku": 0.0,
+    "description": 0.0,
+    "qty": 0.0,
+    "unit": 0.608,
+    "unit_price": 0.0,
+    "amount": 0.0,
+    "currency": 0.0
+  },
+  "demo": "C: PDF table extractor",
+  "input": [
+    "invoice_uk_ruled.pdf",
+    "invoice_us_sections.pdf",
+    "rechnung_de_plain.pdf"
+  ],
+  "run_at": "2026-11-28T09:45:31+00:00",
+  "duration_s": 0.2,
+  "invoices": [
+    {
+      "file": "invoice_uk_ruled.pdf",
+      "layout": "uk-ruled",
+      "invoice_no": "INV-2026-0417",
+      "pages": 2,
+      "lines_found": 31,
+      "rows_valid": 31,
+      "rows_rejected": 0,
+      "printed_subtotal": "£1,014.60",
+      "sum_of_line_amounts": "1014.60",
+      "subtotal_check": "match",
+      "problem": null
+    },
+    {
+      "file": "invoice_us_sections.pdf",
+      "layout": "us-sections",
+      "invoice_no": "10293",
+      "pages": 1,
+      "lines_found": 10,
+      "rows_valid": 8,
+      "rows_rejected": 2,
+      "printed_subtotal": "$1,947.87",
+      "sum_of_line_amounts": "1947.87",
+      "subtotal_check": "match",
+      "problem": null
+    },
+    {
+      "file": "rechnung_de_plain.pdf",
+      "layout": "de-plain",
+      "invoice_no": "RE-88213",
+      "pages": 1,
+      "lines_found": 12,
+      "rows_valid": 12,
+      "rows_rejected": 0,
+      "printed_subtotal": "2.651,00 €",
+      "sum_of_line_amounts": "2651.00",
+      "subtotal_check": "match",
+      "problem": null
+    }
+  ]
+}
